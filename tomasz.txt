@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClassVault | High School Class Reviews & Study Materials</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      background: #f4f6f8;
+      color: #222;
+    }
+    header {
+      background: #1e3a8a;
+      color: white;
+      padding: 1.5rem;
+      text-align: center;
+    }
+    nav {
+      background: #e5e7eb;
+      padding: 0.75rem;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 1rem;
+      text-decoration: none;
+      color: #1e3a8a;
+      font-weight: bold;
+    }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 2rem;
+    }
+    .card {
+      background: white;
+      border-radius: 8px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+    h2 {
+      color: #1e3a8a;
+    }
+    .rating {
+      font-size: 0.95rem;
+      margin-bottom: 0.5rem;
+    }
+    .resource {
+      padding: 0.75rem;
+      border-left: 4px solid #1e3a8a;
+      background: #f9fafb;
+      margin-bottom: 0.75rem;
+    }
+    footer {
+      background: #111827;
+      color: #d1d5db;
+      padding: 1.5rem;
+      font-size: 0.85rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>ClassVault</h1>
+  <p>Honest class reviews + student-tested study materials</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#classes">Classes</a>
+  <a href="#submit">Submit</a>
+</nav>
+
+<div class="container">
+
+  <section id="about" class="card">
+    <h2>What is ClassVault?</h2>
+    <p>
+      ClassVault is a student-run website that helps high school students understand what classes are really like —
+      and how to succeed in them. We focus on <strong>constructive feedback</strong> and <strong>shared study materials</strong>,
+      not personal attacks.
+    </p>
+    <p><strong>Rules:</strong> No insults, no cheating materials, focus on the class experience.</p>
+  </section>
+
+  <section id="classes" class="card">
+    <h2>Example Class Page</h2>
+    <h3>Algebra 2 Honors — Mr. Smith</h3>
+
+    <div class="rating">Clarity: ⭐⭐⭐⭐☆</div>
+    <div class="rating">Workload: ⭐⭐⭐☆☆</div>
+    <div class="rating">Test Difficulty: ⭐⭐⭐⭐☆</div>
+
+    <p><strong>What helped students succeed:</strong><br>
+      Doing homework the same day and reviewing notes weekly.
+    </p>
+
+    <p><strong>What was challenging:</strong><br>
+      Tests are fast-paced and require strong algebra foundations.
+    </p>
+
+    <p><strong>Advice for future students:</strong><br>
+      Ask questions early and don’t fall behind.
+    </p>
+
+    <h4>Study Materials</h4>
+    <div class="resource">
+      <strong>Unit 3 Review Sheet</strong><br>
+      Covers quadratics and factoring. Helpful before tests.
+    </div>
+    <div class="resource">
+      <strong>Practice Problems Packet</strong><br>
+      Extra problems similar to test questions.
+    </div>
+  </section>
+
+  <section id="submit" class="card">
+    <h2>Submit a Review or Study Material</h2>
+    <p>
+      Want to help future students? Submit a class review or share a study resource.
+    </p>
+    <ul>
+      <li>Anonymous submissions</li>
+      <li>All posts are moderated</li>
+      <li>No test answers or cheating materials</li>
+    </ul>
+    <p><em>Submission forms coming soon.</em></p>
+  </section>
+
+</div>
+
+<footer>
+  <p>
+    Disclaimer: All content reflects individual student experiences. ClassVault is not affiliated with any school or district.
+  </p>
+</footer>
+
+</body>
+</html>
